@@ -146,7 +146,7 @@ export default function Home() {
           <span className="label">Search</span>
           <input
             type="text"
-            placeholder="搜尋 AI 錯誤行為、標題、痛點（如：Gitea, Acontis, Build來源, 杜撰）"
+            placeholder="搜尋 AI 錯誤行為、標題、痛點（如：git log, 備份, Build來源, 杜撰）"
             autoComplete="off"
             value={searchQuery}
             onChange={(e) => setSearchQuery(e.target.value)}
